@@ -1,0 +1,5 @@
+1. 웹컴퓨팅이란? 
+
+웹컴퓨팅(Web Computing)은
+인터넷과 웹 기술을 기반으로 사용자가 웹 브라우저를 통해 데이터를 주고받고, 다양한 서비스와 프로그램을 이용할 수 있도록 하는 컴퓨팅 방식이다.
+이 과정에서 HTTP(HyperText Transfer Protocol) 통신을 통해 자원을 요청하고 응답받으며, URL(Uniform Resource Locator)과 URI(Uniform Resource Identifier)를 통해 자원을 식별하고, JSON(JavaScript Object Notation)과 같은 형식을 이용해 데이터를 교환한다.
